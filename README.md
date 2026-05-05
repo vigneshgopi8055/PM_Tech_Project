@@ -24,6 +24,7 @@ The objective is to predict future weather trends (temperature) and analyze rela
 ## 📂 Dataset
 
 * Source: Kaggle – Global Weather Repository
+* Link : https://www.kaggle.com/datasets/nelgiriyewithana/global-weather-repository/code
 * Contains 40+ features including temperature, humidity, wind, air quality, and timestamps
 * Covers multiple countries and cities worldwide
 
