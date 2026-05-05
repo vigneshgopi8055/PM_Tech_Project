@@ -146,43 +146,6 @@ This project aligns with the mission of PM Accelerator by applying data-driven a
 
 ---
 
-## 📁 Project Structure
-
-```
-weather-forecast-project/
-│── data/
-│── notebooks/
-│── src/
-│── images/
-│── report/
-│── README.md
-│── requirements.txt
-```
-
----
-
-## ▶️ How to Run the Project
-
-1. Clone the repository
-
-```
-git clone https://github.com/your-username/weather-forecast-project.git
-```
-
-2. Install dependencies
-
-```
-pip install -r requirements.txt
-```
-
-3. Run the notebook or script
-
-```
-jupyter notebook
-```
-
----
-
 ## 📌 Future Improvements
 
 * Implement advanced models like XGBoost and Prophet
@@ -205,7 +168,3 @@ Aspiring Data Analyst | AI & Data Science Enthusiast
 * Open-source libraries for enabling analysis
 
 ---
-
-## 📬 Contact
-
-Feel free to connect for collaboration or opportunities!
